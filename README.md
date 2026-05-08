@@ -64,6 +64,8 @@
 
 Регион выбран близкий к Европе для оптимизации задержки (latency) и локального хранения данных.
 
+<img width="1046" height="505" alt="image" src="https://github.com/user-attachments/assets/ed0025e7-4e35-4c16-9392-b51488d94aed" />
+
 ---
 
 ## Задание 1. Создание IAM группы и пользователя
@@ -77,11 +79,17 @@
 > **Что делает политика AdministratorAccess?**  
 > Политика `AdministratorAccess` предоставляет пользователю или группе полный доступ ко всем сервисам и ресурсам AWS. Пользователь может создавать, изменять и удалять любые ресурсы в аккаунте.
 
+<img width="1046" height="505" alt="image" src="https://github.com/user-attachments/assets/f9177a4d-268c-47e9-911c-1a621d4f2c8d" />
+
 ### Шаг 2. Создание пользователя
 
 Создала пользователя с именем `cloudstudent` и связала его с группой `Admins`.
 
 Затем вышла из root-аккаунта и произвела вход под новым пользователем.
+
+<img width="1046" height="505" alt="image" src="https://github.com/user-attachments/assets/d007e96a-7149-467d-bad2-7b24201c69bd" />
+<img width="1046" height="505" alt="image" src="https://github.com/user-attachments/assets/542cdf60-134b-4b3d-b4ca-bef11de1647c" />
+<img width="1046" height="505" alt="image" src="https://github.com/user-attachments/assets/dbff891c-7e09-44c2-9d93-d1bd9df54124" />
 
 ### Шаг 3. Вход в консоль AWS
 
@@ -93,6 +101,8 @@ https://523271873433.signin.aws.amazon.com/console
 
 Вошла в систему под логином и паролем нового пользователя `cloudstudent`.
 
+<img width="1046" height="344" alt="image" src="https://github.com/user-attachments/assets/b4ccf1dc-e54d-4473-82a7-c8b91c3ea68f" />
+
 ---
 
 ## Задание 2. Настройка Zero-Spend Budget
@@ -102,6 +112,8 @@ https://523271873433.signin.aws.amazon.com/console
 Создала лимит `Zero spend budget` для контроля расходов.
 
 > **Zero-Spend Budget** — это бюджет AWS с лимитом расходов **$0**. Он используется для уведомления пользователя при появлении любых затрат в аккаунте AWS и помогает избежать случайных расходов.
+
+<img width="1185" height="598" alt="image" src="https://github.com/user-attachments/assets/e469a554-ed1d-447d-81a5-9253446437a3" />
 
 ---
 
@@ -118,6 +130,9 @@ https://523271873433.signin.aws.amazon.com/console
 - **Тип инстанса:** t3.micro (в рамках Free Tier)
 - **Регион:** EU (Frankfurt) — eu-central-1
 
+<img width="1044" height="742" alt="image" src="https://github.com/user-attachments/assets/311641e8-8a20-4434-9ac2-52b4e1da1640" />
+<img width="780" height="749" alt="image" src="https://github.com/user-attachments/assets/4bf0d8d5-ae5e-4f10-ba06-5a153677a46d" />
+
 ### Шаг 2. Создание группы безопасности
 
 Создала новую **Security Group** с двумя правилами:
@@ -130,6 +145,8 @@ https://523271873433.signin.aws.amazon.com/console
 **Назначение:**
 - **HTTP (80):** Разрешить входящий трафик с любого IP-адреса для доступа к веб-сайту
 - **SSH (22):** Разрешить входящий SSH трафик только с вашего текущего IP-адреса для безопасного подключения
+
+<img width="1042" height="768" alt="image" src="https://github.com/user-attachments/assets/ebd11d0d-0907-4659-87ed-67b97c730100" />
 
 ### Шаг 3. User Data скрипт
 
